@@ -1,0 +1,30 @@
+.my-list {
+    min-height: 100vh;
+    background-color: #141414;
+}
+
+.my-list-content {
+    padding: 120px 4% 50px; /* Gives space for the Navbar */
+}
+
+.empty-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50vh;
+    color: #808080;
+    text-align: center;
+}
+
+.empty-list h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* Ensure the Link in Navbar looks like the other list items */
+.link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}

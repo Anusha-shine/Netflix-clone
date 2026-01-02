@@ -1,0 +1,82 @@
+.player {
+    min-height: 100vh; /* Changed from height to min-height */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #000; /* Ensure background is black like Netflix */
+    padding-top: 80px; /* Space for the back button */
+}
+
+.player img {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    cursor: pointer;
+    z-index: 100; /* Make sure it's always clickable */
+}
+
+.player iframe {
+    border-radius: 10px;
+    max-width: 900px; /* Optional: limits how wide the player gets on huge screens */
+    aspect-ratio: 16 / 9; /* Maintains video shape automatically */
+}
+
+.player-info {
+    width: 90%;
+    max-width: 900px;
+    padding: 30px 0; /* Vertical spacing */
+    color: white;
+}
+
+.player-info h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.player-info p {
+    font-size: 18px;
+    color: #e5e5e5;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.player-metadata {
+    display: flex;
+    gap: 25px;
+    font-weight: 600;
+    color: #46d369; /* Netflix green for metadata info */
+}
+.player-title-row {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 15px;
+}
+
+.player-add-btn {
+    background: transparent;
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    padding: 8px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.player-add-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: white;
+}
+
+.player-add-btn.added {
+    background: white;
+    color: black;
+    border-color: white;
+}

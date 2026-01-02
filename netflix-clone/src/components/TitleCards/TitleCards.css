@@ -1,0 +1,114 @@
+.title-cards{
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.title-cards h2{
+    margin-bottom: 8px;
+}
+.card-list{
+    display: flex;
+    gap: 10px;
+    scrollbar-width: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+  scroll-behavior: smooth;
+    -ms-overflow-style: none;
+}
+.card-list::-webkit-scrollbar{
+    width: 0;
+    height: 0;
+}
+.card-list img{
+    width: 240px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    
+}
+.card-list .card{
+    position: relative;
+}
+.card-list .card p{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    text-decoration: none;
+    color: #fff;
+}
+/* ... keep your existing code ... */
+
+.card-list .card {
+    position: relative;
+    transition: transform 0.3s ease; /* Smooth zoom on hover */
+}
+
+.card-list .card:hover {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+/* Watch Later Button Style */
+.list-btn {
+    position: absolute;
+    top: 10px;
+    left: 10px; /* Positioned top-left so it doesn't hit the title */
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: rgba(30, 30, 30, 0.7);
+    color: white;
+    border: 2px solid #fff;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0; /* Hidden by default */
+    transition: opacity 0.3s ease, background-color 0.2s;
+}
+
+/* Show button when the card is hovered */
+.card:hover .list-btn {
+    opacity: 1;
+}
+
+.list-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive adjustment for the button */
+@media (max-width: 500px) {
+    .list-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 15px;
+        top: 5px;
+        left: 5px;
+        opacity: 1; /* Always show on mobile since there is no hover */
+    }
+}
+@media (max-width: 800px) {
+    .title-cards{
+        margin-top: 20px;
+        margin-bottom: 0;
+    }
+    .title-cards h2{
+        font-size: 20px;
+    }
+    .card-list img{
+        width: 200px;
+    }
+    .card-list p{
+        font-size: 12px;
+    }
+}
+@media (max-width: 500px) {
+    .title-cards h2{
+        font-size: 15px;
+    }
+    .card-list img{
+        width: 165px;
+    }
+    .card-list p{
+        font-size: 10px;
+    }
+}
